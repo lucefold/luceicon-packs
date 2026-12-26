@@ -1,0 +1,29 @@
+{
+  "format": "luceicon/2",
+  "name": "MaterialOS",
+  "icons": {
+    "Atlassian.Trello": "icons/Atlassian.Trello.png",
+    "Dropbox.Dropbox": "icons/Dropbox.Dropbox.png",
+    "Evernote.Evernote": "icons/Evernote.Evernote.png",
+    "Google.Chrome": "icons/Google.Chrome.png",
+    "Google.GoogleDrive": "icons/Google.GoogleDrive.png",
+    "Instagram.Instagram": "icons/Instagram.Instagram.png",
+    "LINE.LINE": "icons/LINE.LINE.png",
+    "Microsoft.Camera": "icons/Microsoft.Camera.png",
+    "Microsoft.Clock": "icons/Microsoft.Clock.png",
+    "Microsoft.Photos": "icons/Microsoft.Photos.png",
+    "Microsoft.Skype": "icons/Microsoft.Skype.png",
+    "Microsoft.Store": "icons/Microsoft.Store.png",
+    "Microsoft.WindowsSettings": "icons/Microsoft.WindowsSettings.png",
+    "Mojang.MinecraftLauncher": "icons/Mojang.MinecraftLauncher.png",
+    "Mozilla.Firefox": "icons/Mozilla.Firefox.png",
+    "Netflix.Netflix": "icons/Netflix.Netflix.png",
+    "Plex.Plex": "icons/Plex.Plex.png",
+    "RealVNC.VNCConnect": "icons/RealVNC.VNCConnect.png",
+    "Spotify.Spotify": "icons/Spotify.Spotify.png",
+    "Telegram.Telegram": "icons/Telegram.Telegram.png",
+    "Valve.Steam": "icons/Valve.Steam.png",
+    "WhatsApp.WhatsApp": "icons/WhatsApp.WhatsApp.png",
+    "XCorp.X": "icons/XCorp.X.png"
+  }
+}

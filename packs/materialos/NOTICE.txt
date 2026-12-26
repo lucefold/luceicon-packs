@@ -1,0 +1,17 @@
+MaterialOS · CC BY 4.0
+https://github.com/materialos/android-icon-pack/tree/v1.0.1
+See AUTHORS.txt for credits and LICENSE.txt for the license terms.
+
+Desktop mapping, file selection and packaging by Lucefold, 2026-12-26.
+Matched Android drawables to LuceApp IDs, renamed files and shared identical
+images across matches.
+Material Design Iconography by the MOS Contributors. The release README
+licenses product graphics under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Original PNG files. Artist credits follow the artwork revision in the README.
+The individual Firefox artist remains unverified. The project credit applies.
+
+See packs/materialos/sources.json in the luceicon-packs source archive for
+per-file provenance. Distribute the matching source archive alongside the packs.
+Brand names and marks belong to their respective owners. Their use here does
+not imply endorsement. The artwork license grants no trademark rights.

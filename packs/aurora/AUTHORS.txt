@@ -1,0 +1,2 @@
+Copyright (c) 2026 Lucefold
+Aurora example in @lucefold/luceicon 0.2.0.

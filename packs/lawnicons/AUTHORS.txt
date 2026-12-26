@@ -1,0 +1,8 @@
+Lawnchair team and Lawnicons contributors
+https://github.com/LawnchairLauncher/lawnicons/graphs/contributors
+
+Contributors highlighted in the v2.19.0 README
+- airon-main
+- Hamster45105
+- KTibow
+- TechniKris

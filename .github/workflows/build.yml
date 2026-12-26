@@ -1,0 +1,23 @@
+name: Build icon packs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 build.py build
+      - run: sha256sum -c SHA256SUMS
+        working-directory: dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: luceicon-packs-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error

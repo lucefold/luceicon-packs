@@ -1,0 +1,15 @@
+Circo · Apache-2.0
+https://github.com/Mookiies/CircoIconPack/tree/b481af802201a662845c182a20961a898704521e
+See AUTHORS.txt for credits and LICENSE.txt for the license terms.
+
+Desktop mapping, file selection and packaging by Lucefold, 2026-12-26.
+Matched Android drawables to LuceApp IDs, renamed files and shared identical
+images across matches.
+Original PNG files, including the fallback background and mask. The fallback
+composition keeps the 0.75 icon scale. See IconVectors/ upstream for design
+files where available.
+
+See packs/circo/sources.json in the luceicon-packs source archive for
+per-file provenance. Distribute the matching source archive alongside the packs.
+Brand names and marks belong to their respective owners. Their use here does
+not imply endorsement. The artwork license grants no trademark rights.

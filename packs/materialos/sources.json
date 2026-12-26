@@ -1,0 +1,28 @@
+{
+  "upstream": "https://github.com/materialos/android-icon-pack/tree/v1.0.1",
+  "files": {
+    "icons/Atlassian.Trello.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/trello.png",
+    "icons/Dropbox.Dropbox.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/dropbox.png",
+    "icons/Evernote.Evernote.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/evernote.png",
+    "icons/Google.Chrome.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/chrome.png",
+    "icons/Google.GoogleDrive.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/googledrive.png",
+    "icons/Instagram.Instagram.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/instagram.png",
+    "icons/LINE.LINE.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/line.png",
+    "icons/Microsoft.Camera.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/googlecamera.png",
+    "icons/Microsoft.Clock.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/clock.png",
+    "icons/Microsoft.Photos.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/googlephotos.png",
+    "icons/Microsoft.Skype.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/skype.png",
+    "icons/Microsoft.Store.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/playstore.png",
+    "icons/Microsoft.WindowsSettings.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/settings.png",
+    "icons/Mojang.MinecraftLauncher.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/minecraft.png",
+    "icons/Mozilla.Firefox.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/firefox.png",
+    "icons/Netflix.Netflix.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/netflix.png",
+    "icons/Plex.Plex.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/plex.png",
+    "icons/RealVNC.VNCConnect.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/vnc.png",
+    "icons/Spotify.Spotify.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/spotify.png",
+    "icons/Telegram.Telegram.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/telegram.png",
+    "icons/Valve.Steam.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/steam.png",
+    "icons/WhatsApp.WhatsApp.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/whatsapp.png",
+    "icons/XCorp.X.png": "Project/MaterialOS/app/src/main/res/drawable-nodpi/twitter.png"
+  }
+}

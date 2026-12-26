@@ -1,0 +1,28 @@
+Material Design Iconography by the MOS Contributors
+https://github.com/materialos/Icons
+https://github.com/materialos/Icons/tree/c01fab90791400d0cafdd0086baa21df7d0cdc31
+
+Artist directories of byte-matching artwork at that revision
+icons/Atlassian.Trello.png — Gabriel Zegarra (Gaigzean)
+icons/Dropbox.Dropbox.png — Gabriel Zegarra (Gaigzean)
+icons/Evernote.Evernote.png — Gabriel Zegarra (Gaigzean)
+icons/Google.Chrome.png — Eduardo Pratti (KMZ Icons)
+icons/Google.GoogleDrive.png — Daniel Hickman
+icons/Instagram.Instagram.png — Gabriel Zegarra (Gaigzean)
+icons/LINE.LINE.png — Gabriel Zegarra (Gaigzean)
+icons/Microsoft.Camera.png — Eduardo Pratti (KMZ Icons)
+icons/Microsoft.Clock.png — Greg Ives (Grives)
+icons/Microsoft.Photos.png — Eduardo Pratti (KMZ Icons)
+icons/Microsoft.Skype.png — Gabriel Zegarra (Gaigzean)
+icons/Microsoft.Store.png — Greg Ives (Grives)
+icons/Microsoft.WindowsSettings.png — Corbin Crutchley (crutchcorn)
+icons/Mojang.MinecraftLauncher.png — Daniel Hickman
+icons/Mozilla.Firefox.png — MOS Contributors (individual credit unverified)
+icons/Netflix.Netflix.png — Niko Pennanen
+icons/Plex.Plex.png — Daniel Hickman
+icons/RealVNC.VNCConnect.png — Corbin Crutchley (crutchcorn)
+icons/Spotify.Spotify.png — Gabriel Zegarra (Gaigzean)
+icons/Telegram.Telegram.png — Daniel Hickman
+icons/Valve.Steam.png — Zachary Pierson (zangent)
+icons/WhatsApp.WhatsApp.png — Greg Ives (Grives)
+icons/XCorp.X.png — Gabriel Zegarra (Gaigzean)

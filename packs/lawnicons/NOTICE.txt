@@ -1,0 +1,15 @@
+Lawnicons · Apache-2.0
+https://github.com/LawnchairLauncher/lawnicons/tree/v2.19.0
+See AUTHORS.txt for credits and LICENSE.txt for the license terms.
+
+Desktop mapping, file selection and packaging by Lucefold, 2026-12-26.
+Matched Android drawables to LuceApp IDs, renamed files and shared identical
+images across matches.
+Converted Android vector resources to editable SVG and combined the two color
+modes using foreground tint. All included icons have undergone this conversion.
+Source paths identify the corresponding SVG designs in svgs/.
+
+See packs/lawnicons/sources.json in the luceicon-packs source archive for
+per-file provenance. Distribute the matching source archive alongside the packs.
+Brand names and marks belong to their respective owners. Their use here does
+not imply endorsement. The artwork license grants no trademark rights.
