@@ -6,8 +6,12 @@ Desktop mapping, file selection and packaging by Lucefold, 2026-12-26.
 Matched Android drawables to LuceApp IDs, renamed files and shared identical
 images across matches.
 Converted Android vector resources to editable SVG and combined the two color
-modes using foreground tint. All included icons have undergone this conversion.
+modes using foreground tint. This conversion applies to upstream icons.
 Source paths identify the corresponding SVG designs in svgs/.
+
+Additional desktop artwork by Lucefold, 2026-12-31.
+450 additional SVGs under Apache-2.0 use rounded line drawings with transparent interiors.
+The packs/lawnicons/ paths in sources.json identify local SVGs.
 
 See packs/lawnicons/sources.json in the luceicon-packs source archive for
 per-file provenance. Distribute the matching source archive alongside the packs.

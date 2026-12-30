@@ -6,3 +6,5 @@ Contributors highlighted in the v2.19.0 README
 - Hamster45105
 - KTibow
 - TechniKris
+
+Lucefold — additional desktop SVG artwork, 2026-12-31.

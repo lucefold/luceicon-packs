@@ -11,6 +11,10 @@ Converted Android vector resources to editable SVG and combined the two color
 modes using foreground tint. The adapted icons carry the same CC BY-SA 4.0
 license. Source paths identify the corresponding black SVG designs.
 
+Additional desktop artwork by Lucefold, 2026-12-31.
+432 additional SVGs under CC BY-SA 4.0 use hairline outlines with transparent interiors.
+The packs/arcticons/ paths in sources.json identify local SVGs.
+
 See packs/arcticons/sources.json in the luceicon-packs source archive for
 per-file provenance. Distribute the matching source archive alongside the packs.
 Brand names and marks belong to their respective owners. Their use here does

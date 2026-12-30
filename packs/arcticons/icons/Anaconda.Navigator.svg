@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="256" height="256" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(48 48) scale(1.408) translate(-47.25 -45.25)">
+    <path d="M28 29A27 27 0 1 0 74 54L65 53A18 18 0 1 1 35 35Z" fill="none" stroke="#000000" stroke-width="1.420"/>
+    <g transform="rotate(-32 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+    <g transform="rotate(-16 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+    <g transform="rotate(0 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+    <g transform="rotate(16 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+    <g transform="rotate(32 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+    <g transform="rotate(48 48 47)">
+      <path d="M48 16V25" fill="none" stroke="#000000" stroke-width="1.420"/>
+    </g>
+  </g>
+</svg>

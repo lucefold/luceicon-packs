@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="256" height="256" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="48" cy="48" r="44" fill="#6d3392"/>
+  <g transform="translate(48 48) scale(0.9041) translate(-48 -45.25)">
+    <circle cx="48" cy="48" r="29" fill="none" stroke="#323232" stroke-width="6.71"/>
+    <g transform="rotate(0 48 48)">
+      <circle cx="48" cy="19" r="9" fill="#323232"/>
+      <circle cx="48" cy="19" r="3.6" fill="#6d3392"/>
+    </g>
+    <g transform="rotate(72 48 48)">
+      <circle cx="48" cy="19" r="9" fill="#323232"/>
+      <circle cx="48" cy="19" r="3.6" fill="#6d3392"/>
+    </g>
+    <g transform="rotate(144 48 48)">
+      <circle cx="48" cy="19" r="9" fill="#323232"/>
+      <circle cx="48" cy="19" r="3.6" fill="#6d3392"/>
+    </g>
+    <g transform="rotate(216 48 48)">
+      <circle cx="48" cy="19" r="9" fill="#323232"/>
+      <circle cx="48" cy="19" r="3.6" fill="#6d3392"/>
+    </g>
+    <g transform="rotate(288 48 48)">
+      <circle cx="48" cy="19" r="9" fill="#323232"/>
+      <circle cx="48" cy="19" r="3.6" fill="#6d3392"/>
+    </g>
+  </g>
+</svg>

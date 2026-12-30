@@ -1,3 +1,5 @@
 Copyright 2017, mookie
 Mookiies and Circo Icon Pack contributors
 https://github.com/Mookiies/CircoIconPack/graphs/contributors
+
+Lucefold — additional desktop SVG artwork, 2026-12-31.

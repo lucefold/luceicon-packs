@@ -13,7 +13,7 @@ from zipfile import ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 NOTICES = ("LICENSE.txt", "NOTICE.txt", "AUTHORS.txt")
-VERSION = "1.0.0"
+VERSION = "1.2.0"
 UTF8 = 0x0800
 
 

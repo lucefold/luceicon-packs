@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="256" height="256" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="48" cy="48" r="44" fill="#6d3392"/>
+  <g transform="translate(48 48) scale(0.9389) translate(-48 -48)">
+    <g transform="rotate(0 48 48)">
+      <path d="M27 13H33V24H27ZM39 13H45V24H39ZM51 13H57V24H51ZM63 13H69V24H63Z" fill="#323232"/>
+    </g>
+    <g transform="rotate(90 48 48)">
+      <path d="M27 13H33V24H27ZM39 13H45V24H39ZM51 13H57V24H51ZM63 13H69V24H63Z" fill="#323232"/>
+    </g>
+    <g transform="rotate(180 48 48)">
+      <path d="M27 13H33V24H27ZM39 13H45V24H39ZM51 13H57V24H51ZM63 13H69V24H63Z" fill="#323232"/>
+    </g>
+    <g transform="rotate(270 48 48)">
+      <path d="M27 13H33V24H27ZM39 13H45V24H39ZM51 13H57V24H51ZM63 13H69V24H63Z" fill="#323232"/>
+    </g>
+    <rect x="22" y="22" width="52" height="52" rx="5" fill="#323232"/>
+    <rect x="31" y="31" width="34" height="34" rx="4" fill="#6d3392"/>
+    <rect x="39" y="39" width="18" height="18" rx="3" fill="#323232"/>
+  </g>
+</svg>

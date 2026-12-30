@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="256" height="256" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="48" cy="48" r="44" fill="#169c5a"/>
+  <g transform="translate(48 48) scale(0.8328) translate(-48 -48)">
+    <rect x="14" y="14" width="68" height="68" rx="6" fill="#323232"/>
+    <g transform="translate(48 46) scale(1.12) translate(-48 -41)">
+      <g transform="translate(25 29)">
+        <path d="M21 4 17 8C12 2 6 6 6 12S12 22 17 16L21 20C13 29 0 24 0 12S13 -5 21 4Z" fill="#169c5a" fill-rule="evenodd"/>
+      </g>
+      <g transform="translate(50 29)">
+        <path d="M1 0H7V18H20V24H1Z" fill="#169c5a" fill-rule="evenodd"/>
+      </g>
+    </g>
+    <rect x="23" y="67" width="22" height="5" rx="1" fill="#169c5a"/>
+  </g>
+</svg>

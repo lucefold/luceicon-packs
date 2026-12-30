@@ -194,3 +194,5 @@ SuperJebb — Icon Creator. https://github.com/SuperJebb
 host-sof — Icon Creator. https://github.com/host-sof
 UrAvgCode — Icon Creator. https://github.com/uravgcode
 jay-d-a — Icon Creator. https://github.com/jay-d-a
+
+Lucefold — additional desktop SVG artwork, 2026-12-31.

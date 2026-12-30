@@ -80,9 +80,33 @@ const labels = {
   'File.Default':'文件', 'Folder.Downloads':'下载', 'Folder.Desktop':'桌面', 'File.PDF':'PDF', 'Shell.Web':'网页',
   'Microsoft.Calculator':'计算器', 'Microsoft.Clock':'时钟', 'Microsoft.WindowsSettings':'设置', 'Microsoft.Store':'应用商店',
   'Microsoft.Camera':'相机', 'Microsoft.Photos':'照片', 'Alibaba.Quark':'夸克', 'Baidu.BaiduNetdisk':'百度网盘',
-  'ByteDance.Douyin':'抖音', 'ByteDance.Feishu':'飞书', 'Alibaba.DingTalk':'钉钉', 'Microsoft.FileExplorer':'资源管理器'
+  'ByteDance.Douyin':'抖音', 'ByteDance.Feishu':'飞书', 'Alibaba.DingTalk':'钉钉', 'Microsoft.FileExplorer':'资源管理器',
+  'Microsoft.Notepad':'记事本', 'Microsoft.Paint':'画图',
+  'Microsoft.CommandPrompt':'命令提示符', 'Microsoft.SnippingTool':'截图工具', 'Microsoft.TaskManager':'任务管理器',
+  'Microsoft.StickyNotes':'便笺', 'Tencent.DeskGo':'腾讯桌面整理', 'Tencent.WeCom':'企业微信',
+  'Tencent.TencentMeeting':'腾讯会议', 'Tencent.TencentVideo':'腾讯视频', 'Tencent.QQBrowser':'QQ 浏览器',
+  'Tencent.Foxmail':'Foxmail', 'NetEase.UU':'网易 UU', 'NetEase.MailMaster':'网易邮箱大师',
+  'ByteDance.Doubao':'豆包', 'ByteDance.CapCut':'剪映', 'KuGou.KuGouMusic':'酷狗音乐',
+  'Baidu.Infoflow':'如流', 'Alibaba.AliyunDrive':'阿里云盘', 'Alibaba.QuarkCloudDrive':'夸克网盘',
+  'Huorong.HuorongSecurity':'火绒安全', 'Xiaomi.PCManager':'小米电脑管家', 'Thunder.Thunder':'迅雷',
+  '7zip.7zip':'7-Zip', 'JetBrains.IntelliJ-IDEA-Community':'IntelliJ IDEA', 'JetBrains.PyCharm-Community':'PyCharm',
+  'Google.AndroidStudio':'Android Studio', 'Anaconda.Navigator':'Anaconda Navigator',
+  'JGraph.Draw':'draw.io', 'WallpaperEngineTeam.WallpaperEngine':'Wallpaper Engine',
+  'Shell.ControlPanel':'控制面板','Shell.Network':'网络','Shell.Libraries':'库','Shell.QuickAccess':'快速访问',
+  'Drive.Network':'网络驱动器','Drive.System':'系统盘','Folder.Home':'用户主目录','Folder.Documents':'文档',
+  'Folder.Videos':'视频','Folder.Pictures':'图片','Folder.Music':'音乐','Folder.StartMenu':'开始菜单',
+  'Folder.Startup':'启动','Folder.ProgramFiles':'程序文件','Folder.AppData':'应用数据','Folder.Windows':'Windows 目录',
+  'Microsoft.RegistryEditor':'注册表编辑器','Microsoft.DeviceManager':'设备管理器','Microsoft.TaskScheduler':'任务计划程序',
+  'Microsoft.DiskManagement':'磁盘管理','Microsoft.WindowsSecurity':'Windows 安全中心','Microsoft.ControlPanel':'控制面板',
+  'Microsoft.WindowsTools':'Windows 工具','Microsoft.Calendar':'日历','Microsoft.Mail':'邮件','Microsoft.Weather':'天气',
+  'Microsoft.Maps':'地图','Microsoft.Magnifier':'放大镜','Microsoft.RunDialog':'运行','Microsoft.MediaPlayer':'媒体播放器',
+  'Tencent.DeltaForce':'三角洲行动','RiotGames.LeagueOfLegends':'英雄联盟','HoYoverse.HoYoPlay':'米哈游启动器',
+  'HoYoverse.GenshinImpact':'原神','HoYoverse.StarRail':'崩坏：星穹铁道','Blizzard.BattleNet':'战网',
+  'Blizzard.Overwatch':'守望先锋','Valve.CounterStrike2':'反恐精英 2','ConcernedApe.StardewValley':'星露谷物语',
+  'TeamCherry.HollowKnight':'空洞骑士','ByteDance.Trae':'Trae','iQIYI.iQIYI':'爱奇艺','Kuwo.KuwoMusic':'酷我音乐',
+  'File.XLSX':'Excel 工作簿','File.PPTX':'PowerPoint 演示文稿','File.TXT':'文本文件','File.MD':'Markdown'
 };
-const order = ['aurora','papirus-desktop','lawnicons','arcticons','circo','papirus-android','materialos'];
+const order = ['arcticons','lawnicons','circo'];
 const preferred = Object.keys(labels);
 const rank = id => labels[id] ? preferred.indexOf(id) : preferred.length;
 const label = id => labels[id] || id.split('.').at(-1);
